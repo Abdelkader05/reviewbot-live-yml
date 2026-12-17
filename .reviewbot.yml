@@ -1,4 +1,4 @@
-﻿checkstyle: on
+checkstyle: on
 pmd: on
 spotbugs: on
 error-prone: on
